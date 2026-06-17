@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Tietokanta ja kuitit (paikallista dataa, ei versionhallintaan)
+*.db
+*.db-journal
+.kirjanpito/
+kuitit/
+
+# Editorit
+.idea/
+*.swp
+.DS_Store
